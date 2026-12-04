@@ -6,12 +6,17 @@
     { "slug": "appsflyer", "company": "AppsFlyer" },
     { "slug": "bigid", "company": "BigID" },
     { "slug": "similarweb", "company": "Similarweb" },
-    { "slug": "melio", "company": "Melio" },
     { "slug": "taboola", "company": "Taboola" },
     { "slug": "yotpo", "company": "Yotpo" },
     { "slug": "jfrog", "company": "JFrog" },
     { "slug": "axonius", "company": "Axonius" },
-    { "slug": "lightricks", "company": "Lightricks" }
+    { "slug": "wizinc", "company": "Wiz" },
+    { "slug": "catonetworks", "company": "Cato Networks" },
+    { "slug": "via", "company": "Via" },
+    { "slug": "transmitsecurity", "company": "Transmit Security" },
+    { "slug": "fireblocks", "company": "Fireblocks" },
+    { "slug": "gongio", "company": "Gong" },
+    { "slug": "island", "company": "Island" }
   ],
   "lever": [],
   "comeet": []

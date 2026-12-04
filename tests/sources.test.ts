@@ -32,3 +32,12 @@ test("mapLeverJob maps fields", () => {
   assert.equal(j.location, "Tel Aviv");
   assert.equal(j.postedAt, new Date(1751300000000).toISOString());
 });
+
+test("buildSources has no drushim and covers every configured board", async () => {
+  const { buildSources } = await import("../src/sources/index.js");
+  const names = buildSources().map((s) => s.name);
+  assert.equal(names.includes("drushim"), false);
+  for (const slug of ["wizinc", "catonetworks", "fireblocks"]) {
+    assert.ok(names.includes(`greenhouse:${slug}`), `missing greenhouse:${slug}`);
+  }
+});
