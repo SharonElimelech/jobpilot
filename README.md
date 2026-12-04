@@ -9,7 +9,7 @@ Built because speed wins: candidates who apply within the first 24 hours get dra
 ```
 GitHub Actions (cron, every 2h)
   └─ scraper run (Node.js + TypeScript)
-      ├─ fetch sources (Greenhouse boards, Lever, Drushim, AllJobs)
+      ├─ fetch sources (Greenhouse boards, Lever, AllJobs)
       │    └─ per-source isolation: one failing source never kills the run
       ├─ normalize → dedupe (content hash + unique URL)
       ├─ upsert into Supabase Postgres
@@ -56,5 +56,5 @@ Company career boards are configured in [companies.json](companies.json) — add
 ## Known limitations
 
 - LinkedIn is excluded by design (aggressive anti-bot, ToS risk).
-- Drushim/AllJobs rely on unofficial endpoints/HTML — they may break; per-source isolation keeps the rest of the scan alive and errors are logged to `scan_runs`.
+- Drushim was removed (Dec 2026): its old search endpoint was retired and the site now sits behind bot protection. AllJobs relies on HTML and may break; per-source isolation keeps the rest of the scan alive and errors are logged to `scan_runs`.
 - Comeet career pages are not yet implemented (`companies.json` has a placeholder section).
